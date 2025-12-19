@@ -1,0 +1,6 @@
+GamePlay Guide:
+To pick up, drop and refuel use p,d,f respectively.
+there is five second stop after collision.
+Then the box or passengers on the road after picking 1 up , become enemies as well.
+
+
